@@ -37,6 +37,18 @@ section {
     margin: 0 auto 88px;
 }
 
+.list-links .selected {
+    text-decoration: underline;
+}
+
+.section-title h1 {
+    color: var(--text-secondary-color);
+    font-size: 48px;
+    font-weight: var(--title-weight);
+    text-align: start;
+    margin: 0 auto;
+}
+
 .section-title h2 {
     font-size: 28px;
     font-weight: var(--title-weight);

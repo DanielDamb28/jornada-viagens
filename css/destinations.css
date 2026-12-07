@@ -30,6 +30,15 @@
     margin: 0;
 }
 
+.destination-text {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 24px;
+    justify-content: space-between;
+    height: 220px;
+}
+
 @media screen and (min-width: 768px) {
     .item-img {
         height: 452px;

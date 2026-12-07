@@ -1,0 +1,106 @@
+.capa {
+    width: 100%;
+}
+
+.capa-container {
+    background: url(./../img/imagem-montanha-com-vulcao.jpg) no-repeat center center/cover;
+    height: 460px;
+    padding: 65px 0;
+}
+
+.main-section {
+    margin-bottom: 0;
+}
+
+.section-title .main-title-hr {
+    margin: 16px 0 32px;
+}
+
+.capa-content {
+    color: var(--text-secondary-color);
+    font-size: 20px;
+    line-height: 32px;
+    font-weight: var(--text-weight);
+    width: 85%;
+    margin: 0 auto;
+}
+
+.pacotes-grid {
+    grid-template-areas:
+        "construcao torre"
+        "guarda-chuva guarda-chuva";
+    grid-template-rows: 254px 182px;
+}
+
+.pacotes-sub-title {
+    margin-bottom: 32px;
+    font-size: 32px;
+}
+
+.content-title {
+    font-size: 40px;
+}
+
+.content-title span {
+    font-size: 28px;
+    padding-top: 24px;
+}
+
+.content-text {
+    font-size: 20px;
+    line-height: 32px;
+    font-weight: var(--text-weight);
+}
+
+.construcao {
+    background: url(./../img/construcao-japonesa-mobile.jpg) no-repeat center center/cover;
+    grid-area: construcao;
+}
+
+.torre {
+    background: url(./../img/torre-azul-mobile.jpg) no-repeat center center/cover;
+    grid-area: torre;
+}
+
+.guarda-chuva {
+    background: url(./../img/homem-com-guarda-chuva-mobile.jpg) no-repeat center center/cover;
+    grid-area: guarda-chuva;
+}
+
+.japonesas {
+    background: url(./../img/mulheres-japonesas.jpg) no-repeat center center/cover;
+}
+
+@media screen and (min-width: 768px) {
+    .capa-container {
+        height: 620px;
+        padding: 210px 69px 107px 120px;
+    }
+
+    .capa-container header {
+        width: 579px;
+    }
+
+    .main-section {
+        width: 100%;
+    }
+
+    .capa-content {
+        font-size: 32px;
+        line-height: 150%;
+        width: 579px;
+        margin: 0;
+    }
+
+    .construcao {
+        background: url(./../img/construcao-japonesa-tablet.jpg) no-repeat center center/cover;
+    }
+
+    .torre {
+        background: url(./../img/torre-azul-tablet.jpg) no-repeat center center/cover;
+    }
+
+    .guarda-chuva {
+        background: url(./../img/homem-com-guarda-chuva-tablet.jpg) no-repeat center center/cover;
+    }
+}
