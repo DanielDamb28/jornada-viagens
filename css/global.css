@@ -29,4 +29,57 @@
 
 body {
     font-family: "Montserrat";
+    color: var(--text-primary-color);
+}
+
+section {
+    width: 85%;
+    margin: 0 auto 88px;
+}
+
+.section-title h2 {
+    font-size: 28px;
+    font-weight: var(--title-weight);
+    text-align: center;
+    margin: 0 auto;
+}
+
+.section-title hr {
+    background-color: var(--primary-color);
+    width: 180px;
+    height: 4px;
+    border: none;
+    margin: 16px auto 32px;
+}
+
+.japao {
+    background: url("./../img/bg-japao.jpg") no-repeat center center/cover;
+}
+
+.san-andreas {
+    background: url("./../img/bg-san-andreas.jpg") no-repeat center center/cover;
+}
+
+.paraiba {
+    background: url("./../img/bg-paraiba.jpg") no-repeat center center/cover;
+}
+
+.manaus {
+    background: url("./../img/bg-manaus.jpg") no-repeat center center/cover;
+}
+
+.content-title {
+    font-size: 28px;
+    font-weight: var(--title-weight);
+}
+
+.content-text {
+    font-size: 20px;
+    font-weight: var(--text-weight);
+}
+
+@media screen and (min-width: 768px) {
+    .section-title h2 {
+        font-size: 32px;
+    }
 }

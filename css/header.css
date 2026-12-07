@@ -1,4 +1,4 @@
-header {
+.header {
     background-color: var(--background-tertiary-color);
     display: flex;
     flex-direction: row;
@@ -49,7 +49,7 @@ input[type="checkbox"]:checked ~ nav {
 }
 
 @media screen and (min-width: 768px) {
-    header {
+    .header {
         padding: 0 60px;
     }
 
@@ -86,7 +86,7 @@ input[type="checkbox"]:checked ~ nav {
         display: none;
     }
 
-    header {
+    .header {
         padding: 0 8.5%;
     }
 

@@ -1,0 +1,68 @@
+.text-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.image-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+        "bags passport"
+        "bridge bridge";
+    gap: 24px;
+    margin-top: 24px;
+    height: 460px;
+}
+
+.bags {
+    background: url(../img/bags-mobile.jpg) no-repeat center center/cover;
+    height: 254px;
+    grid-area: bags;
+}
+
+.passport {
+    background: url(../img/passport-mobile.jpg) no-repeat center center/cover;
+    height: 254px;
+    grid-area: passport;
+}
+
+.bridge {
+    background: url(../img/bridge-mobile.jpg) no-repeat center center/cover;
+    height: 182px;
+    grid-column: span 2;
+    grid-area: bridge;
+}
+
+@media screen and (min-width: 768px) {
+    .bags {
+        background: url(../img/bags-tablet.jpg) no-repeat center center/cover;
+    }
+
+    .passport {
+        background: url(../img/passport-tablet.jpg) no-repeat center center/cover;
+    }
+
+    .bridge {
+        background: url(../img/bridge-tablet.jpg) no-repeat center center/cover;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    .payments-content {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .text-content {
+        width: 360px;
+    }
+
+    .image-content {
+        width: 790px;
+        margin-top: 0;
+    }
+}
